@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ArtImage from "./ArtImage";
+import Relief3D from "./Relief3D";
 import WaLink from "./WaLink";
 import Reveal from "./Reveal";
 import { artworks } from "@/data/artworks";
@@ -32,18 +33,22 @@ export default function Hero() {
         </div>
       </Reveal>
 
-      <Reveal delay={0.15} className="lg:col-span-7">
+      <div className="lg:col-span-7">
         <Link href={`/karya/${featured.slug}`} aria-label={`Lihat detail ${featured.title}`} className="block">
-          <div className="relative aspect-[4/3] w-full overflow-hidden bg-sand">
-            <ArtImage art={featured} sizes="(min-width: 1024px) 58vw, 100vw" priority />
-          </div>
+          {featured.image ? (
+            <Relief3D src={featured.image} alt={featured.title} />
+          ) : (
+            <div className="relative aspect-[4/3] w-full overflow-hidden bg-sand">
+              <ArtImage art={featured} sizes="(min-width: 1024px) 58vw, 100vw" priority />
+            </div>
+          )}
         </Link>
         <div className="mt-5 border-l-2 border-walnut pl-4">
           <p className="text-[11px] uppercase tracking-[0.25em] text-walnut">Karya Pilihan · {featured.code}</p>
           <h2 className="mt-2 font-serif text-xl leading-snug sm:text-2xl">{featured.title}</h2>
           <p className="mt-2 max-w-xl text-sm leading-relaxed text-stone">{featured.description}</p>
         </div>
-      </Reveal>
+      </div>
     </section>
   );
 }

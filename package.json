@@ -9,12 +9,14 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "exodeui": "^7.2.29",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.93.0",
     "next": "^15.5.31",
     "ogl": "^1.0.11",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
@@ -22,6 +24,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^15.5.31",
     "tailwindcss": "^4.3.5",

@@ -1,0 +1,352 @@
+{
+  "id": "artboard_gallery_g-cover-flow",
+  "name": "Cover Flow",
+  "width": 827,
+  "height": 500,
+  "backgroundColor": "#F3F1EC",
+  "objects": [
+    {
+      "id": "gallery_mwkjwbcetcc0",
+      "name": "Cover Flow",
+      "type": "Widget",
+      "variant": "listview",
+      "isVisible": true,
+      "isLocked": false,
+      "transform": {
+        "x": 413.5,
+        "y": 250,
+        "rotation": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "opacity": 1,
+        "skew_x": 0,
+        "skew_y": 0
+      },
+      "geometry": {
+        "type": "ListView",
+        "width": 760,
+        "height": 460
+      },
+      "style": {
+        "fill": {
+          "type": "None",
+          "opacity": 0
+        },
+        "stroke": {
+          "color": "transparent",
+          "width": 0,
+          "opacity": 0
+        }
+      },
+      "options": {
+        "motion": "g-cover-flow",
+        "motionTheme": "paper",
+        "motionParams": {},
+        "motionData": {
+          "titles": "var_mwkjwbcetcc0_titles",
+          "subtitles": "var_mwkjwbcetcc0_subtitles",
+          "meta": "var_mwkjwbcetcc0_meta",
+          "details": "var_mwkjwbcetcc0_details",
+          "images": "var_mwkjwbcetcc0_images"
+        },
+        "motionInputs": {
+          "index": "lv_mwkjwbcetcc0_index",
+          "stiffness": "lv_mwkjwbcetcc0_stiffness",
+          "damping": "lv_mwkjwbcetcc0_damping",
+          "amount": "lv_mwkjwbcetcc0_amount",
+          "drag": "lv_mwkjwbcetcc0_drag",
+          "replay": "lv_mwkjwbcetcc0_replay",
+          "next": "lv_mwkjwbcetcc0_next",
+          "prev": "lv_mwkjwbcetcc0_prev",
+          "clicked": "lv_mwkjwbcetcc0_clicked",
+          "selTitle": "lv_mwkjwbcetcc0_selTitle",
+          "selItem": "lv_mwkjwbcetcc0_selItem"
+        },
+        "card": {},
+        "rowMotion": {},
+        "items": [
+          "Proses Memahat",
+          "Membuat Sketsa",
+          "Memilih Bahan",
+          "Finishing",
+          "Melukis",
+          "Belajar Bersama",
+          "Pameran Karya"
+        ],
+        "isDataVarEnabled": false,
+        "orientation": "vertical",
+        "glassEffect": false,
+        "glowIntensity": 0,
+        "showScrollbar": false,
+        "cornerRadius": 16,
+        "accentColor": "#FF5A36",
+        "listBackgroundColor": "#F3F1EC",
+        "itemBackgroundColor": "#FFFFFF",
+        "itemTextColor": "#17161A",
+        "itemBorderColor": "#E7E2D9",
+        "itemBorderWidth": 1,
+        "itemCornerRadius": 16
+      }
+    }
+  ],
+  "animations": [],
+  "inputs": [],
+  "stateMachine": {
+    "inputs": [
+      {
+        "id": "lv_mwkjwbcetcc0_index",
+        "name": "Cover Flow · Selected row",
+        "value": {
+          "type": "Number",
+          "value": 0,
+          "defaultValue": 0,
+          "min": 0,
+          "max": 7,
+          "step": 1
+        },
+        "nodes": [
+          {
+            "id": "in_index_node_0",
+            "x": 120,
+            "y": 120
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_stiffness",
+        "name": "Cover Flow · Spring stiffness",
+        "value": {
+          "type": "Number",
+          "value": 170,
+          "defaultValue": 170,
+          "min": 40,
+          "max": 600,
+          "step": 10
+        },
+        "nodes": [
+          {
+            "id": "in_stiffness_node_0",
+            "x": 160,
+            "y": 154
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_damping",
+        "name": "Cover Flow · Spring damping",
+        "value": {
+          "type": "Number",
+          "value": 22,
+          "defaultValue": 22,
+          "min": 2,
+          "max": 60,
+          "step": 1
+        },
+        "nodes": [
+          {
+            "id": "in_damping_node_0",
+            "x": 200,
+            "y": 188
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_amount",
+        "name": "Cover Flow · Effect amount",
+        "value": {
+          "type": "Number",
+          "value": 1,
+          "defaultValue": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.05
+        },
+        "nodes": [
+          {
+            "id": "in_amount_node_0",
+            "x": 240,
+            "y": 222
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_drag",
+        "name": "Cover Flow · Drag to scroll",
+        "value": {
+          "type": "Boolean",
+          "value": false
+        },
+        "nodes": [
+          {
+            "id": "in_drag_node_0",
+            "x": 280,
+            "y": 256
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_replay",
+        "name": "Cover Flow · Replay",
+        "value": {
+          "type": "Trigger",
+          "value": false
+        },
+        "nodes": [
+          {
+            "id": "in_replay_node_0",
+            "x": 320,
+            "y": 290
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_next",
+        "name": "Cover Flow · Next row",
+        "value": {
+          "type": "Trigger",
+          "value": false
+        },
+        "nodes": [
+          {
+            "id": "in_next_node_0",
+            "x": 120,
+            "y": 324
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_prev",
+        "name": "Cover Flow · Previous row",
+        "value": {
+          "type": "Trigger",
+          "value": false
+        },
+        "nodes": [
+          {
+            "id": "in_prev_node_0",
+            "x": 160,
+            "y": 358
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_clicked",
+        "name": "Cover Flow · Item clicked",
+        "value": {
+          "type": "Trigger",
+          "value": false
+        },
+        "nodes": [
+          {
+            "id": "in_clicked_node_0",
+            "x": 200,
+            "y": 392
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_selTitle",
+        "name": "Cover Flow · Selected title",
+        "value": {
+          "type": "Text",
+          "value": ""
+        },
+        "nodes": [
+          {
+            "id": "in_selTitle_node_0",
+            "x": 240,
+            "y": 426
+          }
+        ]
+      },
+      {
+        "id": "lv_mwkjwbcetcc0_selItem",
+        "name": "Cover Flow · Selected item",
+        "value": {
+          "type": "Text",
+          "value": ""
+        },
+        "nodes": [
+          {
+            "id": "in_selItem_node_0",
+            "x": 280,
+            "y": 460
+          }
+        ]
+      }
+    ],
+    "layers": []
+  },
+  "stateVariables": [
+    {
+      "id": "var_mwkjwbcetcc0_titles",
+      "name": "Cover Flow Titles",
+      "type": "Array",
+      "value": [
+        "Proses Memahat",
+        "Membuat Sketsa",
+        "Memilih Bahan",
+        "Finishing",
+        "Melukis",
+        "Belajar Bersama",
+        "Pameran Karya"
+      ]
+    },
+    {
+      "id": "var_mwkjwbcetcc0_subtitles",
+      "name": "Cover Flow Subtitles",
+      "type": "Array",
+      "value": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "var_mwkjwbcetcc0_meta",
+      "name": "Cover Flow Meta",
+      "type": "Array",
+      "value": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "var_mwkjwbcetcc0_details",
+      "name": "Cover Flow Details",
+      "type": "Array",
+      "value": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "var_mwkjwbcetcc0_images",
+      "name": "Cover Flow Image URLs",
+      "type": "Array",
+      "value": [
+        "/kegiatan/kegiatan-1.jpg",
+        "/kegiatan/kegiatan-2.jpg",
+        "/kegiatan/kegiatan-3.jpg",
+        "/kegiatan/kegiatan-4.jpg",
+        "/kegiatan/kegiatan-5.jpg",
+        "/kegiatan/kegiatan-6.jpg",
+        "/kegiatan/kegiatan-7.jpg"
+      ]
+    }
+  ]
+}
